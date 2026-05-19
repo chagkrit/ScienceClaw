@@ -1,0 +1,24 @@
+{
+  "name": "scienceclaw",
+  "displayName": "ScienceClaw",
+  "version": "2026.3.9",
+  "description": "A self-evolving AI research colleague for scientists, with 285 skills across literature search, scientific databases, analysis, visualization, writing, and research workflows.",
+  "author": {
+    "name": "beita6969",
+    "url": "https://github.com/beita6969"
+  },
+  "repository": "https://github.com/chagkrit/ScienceClaw",
+  "homepage": "https://github.com/chagkrit/ScienceClaw",
+  "license": "MIT",
+  "keywords": [
+    "science",
+    "research",
+    "academic",
+    "literature-review",
+    "data-analysis",
+    "bioinformatics",
+    "chemistry",
+    "scientific-writing"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "scienceclaw",
+  "owner": {
+    "name": "Chagkrit",
+    "url": "https://github.com/chagkrit"
+  },
+  "metadata": {
+    "description": "Claude Code marketplace for the ScienceClaw scientific research skill collection based on beita6969/ScienceClaw.",
+    "homepage": "https://github.com/chagkrit/ScienceClaw",
+    "upstream": "https://github.com/beita6969/ScienceClaw"
+  },
+  "plugins": [
+    {
+      "name": "scienceclaw",
+      "version": "2026.3.9",
+      "source": {
+        "source": "github",
+        "repo": "chagkrit/ScienceClaw",
+        "ref": "main"
+      },
+      "description": "A scientific research assistant plugin with 285 skills for literature search, databases, statistics, visualization, and scientific writing."
+    }
+  ]
+}

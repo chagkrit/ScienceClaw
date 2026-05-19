@@ -20,6 +20,17 @@
 
 General-purpose AI assistants are built for everyone. ScienceClaw is built for **researchers**.
 
+## Claude Code Marketplace Installation
+
+Install this repository as a Claude Code plugin marketplace:
+
+```text
+/plugin marketplace add chagkrit/ScienceClaw
+/plugin install scienceclaw@scienceclaw
+```
+
+After installation, ScienceClaw skills are available through the `scienceclaw` plugin namespace.
+
 The core idea is simple: an AI that does real scientific work — searching literature, querying databases, running analyses — and **gets better at it the more you use it**. It remembers your research context across sessions, adapts its skills to your field, and never fabricates a citation.
 
 ScienceClaw is built on the [OpenClaw](https://github.com/openclaw/openclaw) engine, but redesigned from the ground up for academic research.
