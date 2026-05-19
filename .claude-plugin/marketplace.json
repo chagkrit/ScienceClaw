@@ -12,12 +12,8 @@
   "plugins": [
     {
       "name": "scienceclaw",
-      "version": "2026.3.9",
-      "source": {
-        "source": "github",
-        "repo": "chagkrit/ScienceClaw",
-        "ref": "main"
-      },
+      "version": "2026.3.10",
+      "source": "./",
       "description": "A scientific research assistant plugin with 285 skills for literature search, databases, statistics, visualization, and scientific writing."
     }
   ]

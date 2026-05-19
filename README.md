@@ -26,6 +26,7 @@ Install this repository as a Claude Code plugin marketplace:
 
 ```text
 /plugin marketplace add chagkrit/ScienceClaw
+/plugin marketplace update scienceclaw
 /plugin install scienceclaw@scienceclaw
 ```
 
