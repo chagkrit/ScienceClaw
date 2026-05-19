@@ -1,6 +1,5 @@
 {
   "name": "scienceclaw",
-  "displayName": "ScienceClaw",
   "version": "2026.3.9",
   "description": "A self-evolving AI research colleague for scientists, with 285 skills across literature search, scientific databases, analysis, visualization, writing, and research workflows.",
   "author": {
